@@ -11,9 +11,15 @@ After setup, it is recommended you update this README to describe your custom im
 
 To rebase an existing atomic Fedora installation to the latest build:
 
-- First rebase to the unsigned image, to get the proper signing keys and policies installed:
+- First rebase to an unsigned image, to get the proper signing keys and policies installed:
   ```
-  bootc switch ghcr.io/simeon181/axiom-os:latest
+  bootc switch ghcr.io/simeon181/axiom-os-main:latest
+  ```
+  ```
+  bootc switch ghcr.io/simeon181/axiom-os-nvidia:latest
+  ```
+  ```
+  bootc switch ghcr.io/simeon181/axiom-os-nvidia-lts:latest
   ```
 - Reboot to complete the rebase:
   ```
@@ -21,7 +27,13 @@ To rebase an existing atomic Fedora installation to the latest build:
   ```
 - Then rebase to the signed image, like so:
   ```
-  bootc switch --enforce-container-sigpolicy ghcr.io/simeon181/axiom-os:latest
+  bootc switch --enforce-container-sigpolicy ghcr.io/simeon181/axiom-os-main:latest
+  ```
+  ```
+  bootc switch --enforce-container-sigpolicy ghcr.io/simeon181/axiom-os-nvidia:latest
+  ```
+  ```
+  bootc switch --enforce-container-sigpolicy ghcr.io/simeon181/axiom-os-nvidia-lts:latest
   ```
 - Reboot again to complete the installation
   ```
