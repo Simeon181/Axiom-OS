@@ -28,6 +28,8 @@ jobs:
         recipe:
           # !! Add your recipes here
           - axiom-os-main-recipe.yml
+          - axiom-os-nvidia-recipe.yml
+          -axiom-os-nvidia-lts-recipe.yml
           - bazzite-kde-recipe.yml
     steps:
       # the build is fully handled by the reusable github action
