@@ -27,7 +27,7 @@ jobs:
       matrix:
         recipe:
           # !! Add your recipes here
-          - axiom-os-recipe.yml
+          - axiom-os-main-recipe.yml
           - bazzite-kde-recipe.yml
     steps:
       # the build is fully handled by the reusable github action
